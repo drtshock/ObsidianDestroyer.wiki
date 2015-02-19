@@ -31,7 +31,9 @@ drtshock - author
 squidicuz - author  
 turt2live - per chunk durability saving  
 
-[MEDIA=youtube]ozxD_qhDvxs[/MEDIA]
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=ozxD_qhDvxs
+" target="_blank"><img src="http://img.youtube.com/vi/ozxD_qhDvxs/0.jpg" 
+alt="Tutorial Video" width="240" height="180" border="10" /></a>
 
 For further help, please join #drtshock on Espernet and talk to squidicuz or drtshock :)
 
