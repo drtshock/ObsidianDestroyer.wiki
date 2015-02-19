@@ -13,16 +13,16 @@
 * Fixed all open bug reports!
 
 * `Materials.yml` provides in depth configuration per material.
-* 'Config.yml' provides basic configuration.
+* `Config.yml` provides basic configuration.
 
 ### Commands and Permissions
-'obsidiandestroyer.admin' - All Commands.
-'obsidiandestroyer.check' - Check durability of a block with an item.
+`obsidiandestroyer.admin` - All Commands.
+`obsidiandestroyer.check` - Check durability of a block with an item.
 
-'od' - shows help.
-'od reload' - reloads config and materials files.
-'od reset' - resets all currently saved durabilities.
-'od version' - checks version.
+`od` - shows help.
+`od reload` - reloads config and materials files.
+`od reset` - resets all currently saved durabilities.
+`od version` - checks version.
 
 ### Authors
 drtshock - author
