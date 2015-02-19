@@ -16,18 +16,20 @@
 * `Config.yml` provides basic configuration.
 
 ### Commands and Permissions
-`obsidiandestroyer.admin` - All Commands.\\
+`obsidiandestroyer.admin` - All Commands.
 `obsidiandestroyer.check` - Check durability of a block with an item.
 
-`od` - shows help.\\
-`od reload` - reloads config and materials files.\\
-`od reset` - resets all currently saved durabilities.\\
+`od` - shows help.  
+`od reload` - reloads config and materials files.  
+`od reset` - resets all currently saved durabilities.  
 `od version` - checks version.
 
+***
+
 ### Authors
-drtshock - author
-squidicuz - author
-turt2live - per chunk durability saving
+drtshock - author  
+squidicuz - author  
+turt2live - per chunk durability saving  
 
 [MEDIA=youtube]ozxD_qhDvxs[/MEDIA]
 
