@@ -12,7 +12,7 @@
 * Now supports ALL Factions versions from FactionsUUID 1.6.x, 1.8.x, and 2.x with mcore.
 * Fixed all open bug reports!
 
-* 'Materials.yml' provides in depth configuration per material.
+* `Materials.yml` provides in depth configuration per material.
 * 'Config.yml' provides basic configuration.
 
 ### Commands and Permissions
