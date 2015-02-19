@@ -16,7 +16,7 @@
 * `Config.yml` provides basic configuration.
 
 ### Commands and Permissions
-`obsidiandestroyer.admin` - All Commands.
+`obsidiandestroyer.admin` - All Commands.  
 `obsidiandestroyer.check` - Check durability of a block with an item.
 
 `od` - shows help.  
